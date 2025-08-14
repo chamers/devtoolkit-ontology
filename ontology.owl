@@ -1,0 +1,794 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://devtoolkit.space/ontology#"
+     xml:base="https://devtoolkit.space/ontology"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://devtoolkit.space/ontology">
+        <owl:versionIRI rdf:resource="https://devtoolkit.space/ontology/1.0.0"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-14</terms:created>
+        <terms:creator rdf:nodeID="genid1"/>
+        <terms:description xml:lang="en">An ontology for describing developer tools and resources (e.g., categories, pricing models, tags, and user feedback) used by the DevToolkit app.</terms:description>
+        <terms:language>en</terms:language>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-14</terms:modified>
+        <terms:publisher xml:lang="en">DevToolkit</terms:publisher>
+        <terms:rights xml:lang="en">© 2025 DevToolkit</terms:rights>
+        <terms:source rdf:resource="https://github.com/chamers/devtoolkit-ontology"/>
+        <terms:title xml:lang="en">DevToolkit Ontology</terms:title>
+        <vann:preferredNamespacePrefix>dtool</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>https://devtoolkit.space/ontology#</vann:preferredNamespaceUri>
+        <rdfs:label xml:lang="en">DevToolkit Ontology</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://devtoolkit.space/"/>
+        <owl:versionInfo>1.0.0</owl:versionInfo>
+    </owl:Ontology>
+    <rdf:Description rdf:nodeID="genid1">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:mbox rdf:resource="mailto:christel@devtoolkit.space"/>
+        <foaf:name>Christel Hamers</foaf:name>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/language -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/language"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/publisher -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/rights -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/rights"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/source -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#inScheme -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#inScheme"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/mbox -->
+
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/mbox"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/name -->
+
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/name"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://devtoolkit.space/ontology#hasCategory -->
+
+
+    <owl:ObjectProperty rdf:about="https://devtoolkit.space/ontology#hasCategory">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <rdfs:label>has category</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#hasComment -->
+
+
+    <owl:ObjectProperty rdf:about="https://devtoolkit.space/ontology#hasComment">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="https://devtoolkit.space/ontology#Comment"/>
+        <rdfs:label>has comment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#hasPricingModel -->
+
+
+    <owl:ObjectProperty rdf:about="https://devtoolkit.space/ontology#hasPricingModel">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="https://devtoolkit.space/ontology#PricingModel"/>
+        <rdfs:label>has pricing model</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#hasProjectType -->
+
+
+    <owl:ObjectProperty rdf:about="https://devtoolkit.space/ontology#hasProjectType">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="https://devtoolkit.space/ontology#ProjectType"/>
+        <rdfs:label>has project type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://devtoolkit.space/ontology#author -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#author">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>author</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#commentDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#commentDate">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Comment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label>comment date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#commentText -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#commentText">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Comment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>comment text</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#commentUser -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#commentUser">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Comment"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>comment user</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#createdAt -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#createdAt">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label>created at</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#description -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#description">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#hasTag -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#hasTag">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Simple string tags (alternatively, model tags as SKOS concepts if you need hierarchy).</rdfs:comment>
+        <rdfs:label>has tag</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#isFeatured -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#isFeatured">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>is featured</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#isMobileFriendly -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#isMobileFriendly">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label>is mobile friendly</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#logoUrl -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#logoUrl">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+        <rdfs:label>logo URL</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#rating -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#rating">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>Allowed range 0..5 (enforced at application or SHACL level).</rdfs:comment>
+        <rdfs:label>rating</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#title -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#title">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>title</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#updatedAt -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#updatedAt">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label>updated at</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#websiteUrl -->
+
+
+    <owl:DatatypeProperty rdf:about="https://devtoolkit.space/ontology#websiteUrl">
+        <rdfs:domain rdf:resource="https://devtoolkit.space/ontology#Resource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+        <rdfs:label>website URL</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#Concept -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#ConceptScheme -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Category -->
+
+
+    <owl:Class rdf:about="https://devtoolkit.space/ontology#Category">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment>A topical category for a Resource.</rdfs:comment>
+        <rdfs:label>Category</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Comment -->
+
+
+    <owl:Class rdf:about="https://devtoolkit.space/ontology#Comment">
+        <rdfs:comment>A user comment attached to a Resource.</rdfs:comment>
+        <rdfs:label>Comment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#PricingModel -->
+
+
+    <owl:Class rdf:about="https://devtoolkit.space/ontology#PricingModel">
+        <rdfs:comment>Pricing model for a Resource (e.g., Free, Paid, Freemium, Open Source).</rdfs:comment>
+        <rdfs:label>Pricing Model</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#ProjectType -->
+
+
+    <owl:Class rdf:about="https://devtoolkit.space/ontology#ProjectType">
+        <rdfs:comment>Type of project behind the resource (e.g., Official, Community, Personal).</rdfs:comment>
+        <rdfs:label>Project Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Resource -->
+
+
+    <owl:Class rdf:about="https://devtoolkit.space/ontology#Resource">
+        <rdfs:comment>A development resource (tool, framework, library, API, etc.) presented in DevToolkit.</rdfs:comment>
+        <rdfs:label>Resource</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://devtoolkit.space/ontology#AIML -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#AIML">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>AI/ML</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#APIs -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#APIs">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>APIs</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Accessibility -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Accessibility">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Accessibility</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Backend -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Backend">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Backend</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#CSS -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#CSS">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>CSS</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#CategoryScheme -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#CategoryScheme">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+        <skos:prefLabel>DevToolkit Categories</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Community -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Community">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#ProjectType"/>
+        <rdfs:label>Community</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Design -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Design">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Design</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#DevOps -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#DevOps">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>DevOps</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Development -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Development">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Development</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Frameworks -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Frameworks">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Frameworks</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Free -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Free">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#PricingModel"/>
+        <rdfs:label>Free</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Freemium -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Freemium">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#PricingModel"/>
+        <rdfs:label>Freemium</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Frontend -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Frontend">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Frontend</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Fullstack -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Fullstack">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Fullstack</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#HTML -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#HTML">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>HTML</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#JavaScript -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#JavaScript">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>JavaScript</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Official -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Official">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#ProjectType"/>
+        <rdfs:label>Official</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#OpenSource -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#OpenSource">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#PricingModel"/>
+        <rdfs:label>Open Source</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Paid -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Paid">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#PricingModel"/>
+        <rdfs:label>Paid</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Personal -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Personal">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#ProjectType"/>
+        <rdfs:label>Personal</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Productivity -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Productivity">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Productivity</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Security -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Security">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Security</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#Testing -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#Testing">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Testing</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#TypeScript -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#TypeScript">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>TypeScript</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#UIUX -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#UIUX">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>UI/UX</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://devtoolkit.space/ontology#VersionControl -->
+
+
+    <owl:NamedIndividual rdf:about="https://devtoolkit.space/ontology#VersionControl">
+        <rdf:type rdf:resource="https://devtoolkit.space/ontology#Category"/>
+        <skos:inScheme rdf:resource="https://devtoolkit.space/ontology#CategoryScheme"/>
+        <skos:prefLabel>Version Control</skos:prefLabel>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+

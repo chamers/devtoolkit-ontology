@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="resources/primer.css" media="screen"/>
+<link rel="stylesheet" href="resources/rec.css" media="screen"/>
+<link rel="stylesheet" href="resources/extra.css" media="screen"/>
+<link rel="stylesheet" href="resources/owl.css" media="screen"/>
+<link rel="stylesheet" href="resources/dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" href="resources/light.css" media="(prefers-color-scheme: light)"/>
+<link rel="stylesheet" href="resources/slider.css" media="screen"/>
+<meta name="color-scheme" content="dark light">
+<script type="module" src="resources/dark-mode-toggle.mjs"></script><div class="darkmode">
+	<dark-mode-toggle class="slider"></dark-mode-toggle>
+</div>
+ <title>DevToolkit Ontology</title>
+
+
+<!-- SCHEMA.ORG METADATA -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://devtoolkit.space/ontology#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://devtoolkit.space/ontology#","name":"DevToolkit Ontology", "headline":"Document describing the ontology https://devtoolkit.space/ontology#", "dateReleased":"2025-08-14", "dateModified":"2025-08-14", "version":"1.0.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Christel Hamers"}]}</script>
+
+<script src="resources/jquery.js"></script> 
+<script src="resources/marked.min.js"></script> 
+    <script> 
+function loadHash() {
+  jQuery(".markdown").each(function(el){jQuery(this).after(marked.parse(jQuery(this).text())).remove()});
+	var hash = location.hash;
+	if($(hash).offset()!=null){
+	  $('html, body').animate({scrollTop: $(hash).offset().top}, 0);
+}
+	loadTOC();
+}
+function loadTOC(){
+	//process toc dynamically
+	  var t='<h2>Table of contents</h2><ul>';i = 1;j=0;
+	  jQuery(".list").each(function(){
+		if(jQuery(this).is('h2')){
+			if(j>0){
+				t+='</ul>';
+				j=0;
+			}
+			t+= '<li>'+i+'. <a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+			i++;
+		}
+		if(jQuery(this).is('h3')){
+			if(j==0){
+				t+='<ul>';
+			}
+			j++;
+			t+= '<li>'+(i-1)+'.'+j+'. '+'<a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+		}
+	  });
+	  t+='</ul>';
+	  $("#toc").html(t); 
+}
+$(function(){
+    loadHash();
+}); $.fn.ignore = function(sel){
+        return this.clone().find(sel||">*").remove().end();
+ }; 
+   </script> 
+  </head> 
+
+<body>
+<div class="container">
+<div class="head">
+<div style="float:right">language <a href="index-en.html"><b>en</b></a> </div>
+<h1>DevToolkit Ontology</h1>
+<h2>Release: 2025-08-14</h2>
+
+
+<dl>
+<dt>Modified on: 2025-08-14</dt>
+<dt>This version:</dt>
+<dd><a href="https://devtoolkit.space/ontology/1.0.0">https://devtoolkit.space/ontology/1.0.0</a></dd>
+<dt>Latest version:</dt>
+<dd><a href="https://devtoolkit.space/ontology#">https://devtoolkit.space/ontology#</a></dd>
+<dt>Revision:</dt>
+<dd>1.0.0</dd>
+<dt>Authors:</dt>
+<dd>Christel Hamers<a href="mailto:christel@devtoolkit.space">&#9993;</a></dd>
+
+<dt>Publisher:</dt>
+<dd>DevToolkit</dd>
+<dt>Source:</dt>
+<dd><a href="https://github.com/chamers/devtoolkit-ontology">https://github.com/chamers/devtoolkit-ontology</a></dd>
+
+<dt>See also:</dt>
+<dd><a href="https://devtoolkit.space/">https://devtoolkit.space/</a></dd>
+
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
+</dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
+<!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
+<dd>Christel Hamers. DevToolkit Ontology. Revision: 1.0.0. Retrieved from: https://devtoolkit.space/ontology/1.0.0</dd>
+</dl>
+
+<hr/>
+</div>
+<div class="status">
+<div>
+<span>Ontology Specification Draft</span>
+</div>
+</div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
+This is a placeholder text for the abstract. The abstract should contain a couple of sentences summarizing the ontology and its purpose.</span>
+</div>
+<div id="toc"></div> 
+
+<!--INTRODUCTION SECTION-->
+    <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This is a place holder text for the introduction. The introduction should briefly describe the ontology, its motivation, state of the art and goals.</span>
+<div id="namespacedeclarations">
+<h3 id="ns" class="list">Namespace declarations</h3>
+<div id="ns" align="center">
+<table>
+<caption> <a href="#ns"> Table 1</a>: Namespaces used in the document </caption>
+<tbody>
+<tr><td><b>dcterms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
+<tr><td><b>dtool</b></td><td>&lt;https://devtoolkit.space/ontology#&gt;</td></tr>
+<tr><td><b>dtools</b></td><td>&lt;https://devtoolkit.space/schema#&gt;</td></tr>
+<tr><td><b>foaf</b></td><td>&lt;http://xmlns.com/foaf/0.1/&gt;</td></tr>
+<tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
+<tr><td><b>rdf</b></td><td>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;</td></tr>
+<tr><td><b>rdfs</b></td><td>&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</td></tr>
+<tr><td><b>skos</b></td><td>&lt;http://www.w3.org/2004/02/skos/core#&gt;</td></tr>
+<tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
+<tr><td><b>xml</b></td><td>&lt;http://www.w3.org/XML/1998/namespace&gt;</td></tr>
+<tr><td><b>xsd</b></td><td>&lt;http://www.w3.org/2001/XMLSchema#&gt;</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+  
+
+<!--OVERVIEW SECTION-->
+    <div id="overview"><h2 id="overv" class="list">DevToolkit Ontology: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This ontology has the following classes and properties.</span>
+<h4>Classes</h4>
+<ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a>
+   </li>
+   <li>
+      <a href="#Comment" title="https://devtoolkit.space/ontology#Comment">Comment</a>
+   </li>
+   <li>
+      <a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a>
+   </li>
+   <li>
+      <a href="#ProjectType" title="https://devtoolkit.space/ontology#ProjectType">Project Type</a>
+   </li>
+   <li>
+      <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a>
+   </li>
+</ul><h4>Object Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#hasCategory" title="https://devtoolkit.space/ontology#hasCategory">has category</a>
+   </li>
+   <li>
+      <a href="#hasComment" title="https://devtoolkit.space/ontology#hasComment">has comment</a>
+   </li>
+   <li>
+      <a href="#hasPricingModel"
+         title="https://devtoolkit.space/ontology#hasPricingModel">has pricing model</a>
+   </li>
+   <li>
+      <a href="#hasProjectType" title="https://devtoolkit.space/ontology#hasProjectType">has project type</a>
+   </li>
+</ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#author" title="https://devtoolkit.space/ontology#author">author</a>
+   </li>
+   <li>
+      <a href="#commentDate" title="https://devtoolkit.space/ontology#commentDate">comment date</a>
+   </li>
+   <li>
+      <a href="#commentText" title="https://devtoolkit.space/ontology#commentText">comment text</a>
+   </li>
+   <li>
+      <a href="#commentUser" title="https://devtoolkit.space/ontology#commentUser">comment user</a>
+   </li>
+   <li>
+      <a href="#createdAt" title="https://devtoolkit.space/ontology#createdAt">created at</a>
+   </li>
+   <li>
+      <a href="#description" title="https://devtoolkit.space/ontology#description">description</a>
+   </li>
+   <li>
+      <a href="#hasTag" title="https://devtoolkit.space/ontology#hasTag">has tag</a>
+   </li>
+   <li>
+      <a href="#isFeatured" title="https://devtoolkit.space/ontology#isFeatured">is featured</a>
+   </li>
+   <li>
+      <a href="#isMobileFriendly"
+         title="https://devtoolkit.space/ontology#isMobileFriendly">is mobile friendly</a>
+   </li>
+   <li>
+      <a href="#logoUrl" title="https://devtoolkit.space/ontology#logoUrl">logo URL</a>
+   </li>
+   <li>
+      <a href="#rating" title="https://devtoolkit.space/ontology#rating">rating</a>
+   </li>
+   <li>
+      <a href="#title" title="https://devtoolkit.space/ontology#title">title</a>
+   </li>
+   <li>
+      <a href="#updatedAt" title="https://devtoolkit.space/ontology#updatedAt">updated at</a>
+   </li>
+   <li>
+      <a href="#websiteUrl" title="https://devtoolkit.space/ontology#websiteUrl">website URL</a>
+   </li>
+</ul><h4>Named Individuals</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#Accessibility" title="https://devtoolkit.space/ontology#Accessibility">Accessibility</a>
+   </li>
+   <li>
+      <a href="#AIML" title="https://devtoolkit.space/ontology#AIML">AI/ML</a>
+   </li>
+   <li>
+      <a href="#APIs" title="https://devtoolkit.space/ontology#APIs">APIs</a>
+   </li>
+   <li>
+      <a href="#Backend" title="https://devtoolkit.space/ontology#Backend">Backend</a>
+   </li>
+   <li>
+      <a href="#Community" title="https://devtoolkit.space/ontology#Community">Community</a>
+   </li>
+   <li>
+      <a href="#CSS" title="https://devtoolkit.space/ontology#CSS">CSS</a>
+   </li>
+   <li>
+      <a href="#Design" title="https://devtoolkit.space/ontology#Design">Design</a>
+   </li>
+   <li>
+      <a href="#Development" title="https://devtoolkit.space/ontology#Development">Development</a>
+   </li>
+   <li>
+      <a href="#DevOps" title="https://devtoolkit.space/ontology#DevOps">DevOps</a>
+   </li>
+   <li>
+      <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a>
+   </li>
+   <li>
+      <a href="#Frameworks" title="https://devtoolkit.space/ontology#Frameworks">Frameworks</a>
+   </li>
+   <li>
+      <a href="#Free" title="https://devtoolkit.space/ontology#Free">Free</a>
+   </li>
+   <li>
+      <a href="#Freemium" title="https://devtoolkit.space/ontology#Freemium">Freemium</a>
+   </li>
+   <li>
+      <a href="#Frontend" title="https://devtoolkit.space/ontology#Frontend">Frontend</a>
+   </li>
+   <li>
+      <a href="#Fullstack" title="https://devtoolkit.space/ontology#Fullstack">Fullstack</a>
+   </li>
+   <li>
+      <a href="#HTML" title="https://devtoolkit.space/ontology#HTML">HTML</a>
+   </li>
+   <li>
+      <a href="#JavaScript" title="https://devtoolkit.space/ontology#JavaScript">JavaScript</a>
+   </li>
+   <li>
+      <a href="#Official" title="https://devtoolkit.space/ontology#Official">Official</a>
+   </li>
+   <li>
+      <a href="#OpenSource" title="https://devtoolkit.space/ontology#OpenSource">Open Source</a>
+   </li>
+   <li>
+      <a href="#Paid" title="https://devtoolkit.space/ontology#Paid">Paid</a>
+   </li>
+   <li>
+      <a href="#Personal" title="https://devtoolkit.space/ontology#Personal">Personal</a>
+   </li>
+   <li>
+      <a href="#Productivity" title="https://devtoolkit.space/ontology#Productivity">Productivity</a>
+   </li>
+   <li>
+      <a href="#Security" title="https://devtoolkit.space/ontology#Security">Security</a>
+   </li>
+   <li>
+      <a href="#Testing" title="https://devtoolkit.space/ontology#Testing">Testing</a>
+   </li>
+   <li>
+      <a href="#TypeScript" title="https://devtoolkit.space/ontology#TypeScript">TypeScript</a>
+   </li>
+   <li>
+      <a href="#UIUX" title="https://devtoolkit.space/ontology#UIUX">UI/UX</a>
+   </li>
+   <li>
+      <a href="#VersionControl" title="https://devtoolkit.space/ontology#VersionControl">Version Control</a>
+   </li>
+</ul><iframe src="webvowl/index.html"></iframe> 
+</div>
+  
+
+<!--DESCRIPTION SECTION-->
+    <div id="description"><h2 id="desc" class="list">DevToolkit Ontology: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+
+<span class="markdown">An ontology for describing developer tools and resources (e.g., categories, pricing models, tags, and user feedback) used by the DevToolkit app.</span></div>
+   
+
+<!--CROSSREF SECTION-->
+   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for DevToolkit Ontology classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by DevToolkit Ontology.
+<div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a></li>
+  <li><a href="#Comment" title="https://devtoolkit.space/ontology#Comment">Comment</a></li>
+  <li><a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a></li>
+  <li><a href="#ProjectType" title="https://devtoolkit.space/ontology#ProjectType">Project Type</a></li>
+  <li><a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a></li>
+ </ul>
+ <div class="entity" id="Category">
+  <h3>Category<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Category</p>
+  <div class="comment">
+   <span class="markdown">A topical category for a Resource.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasCategory" title="https://devtoolkit.space/ontology#hasCategory">has category</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#AIML" title="https://devtoolkit.space/ontology#AIML">AI/ML</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#APIs" title="https://devtoolkit.space/ontology#APIs">APIs</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Accessibility" title="https://devtoolkit.space/ontology#Accessibility">Accessibility</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Backend" title="https://devtoolkit.space/ontology#Backend">Backend</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#CSS" title="https://devtoolkit.space/ontology#CSS">CSS</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Design" title="https://devtoolkit.space/ontology#Design">Design</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#DevOps" title="https://devtoolkit.space/ontology#DevOps">DevOps</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Development" title="https://devtoolkit.space/ontology#Development">Development</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Frameworks" title="https://devtoolkit.space/ontology#Frameworks">Frameworks</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Frontend" title="https://devtoolkit.space/ontology#Frontend">Frontend</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Fullstack" title="https://devtoolkit.space/ontology#Fullstack">Fullstack</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#HTML" title="https://devtoolkit.space/ontology#HTML">HTML</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#JavaScript" title="https://devtoolkit.space/ontology#JavaScript">JavaScript</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Productivity" title="https://devtoolkit.space/ontology#Productivity">Productivity</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Security" title="https://devtoolkit.space/ontology#Security">Security</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Testing" title="https://devtoolkit.space/ontology#Testing">Testing</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#TypeScript" title="https://devtoolkit.space/ontology#TypeScript">TypeScript</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#UIUX" title="https://devtoolkit.space/ontology#UIUX">UI/UX</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#VersionControl" title="https://devtoolkit.space/ontology#VersionControl">Version Control</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Comment">
+  <h3>Comment<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Comment</p>
+  <div class="comment">
+   <span class="markdown">A user comment attached to a Resource.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#commentDate" title="https://devtoolkit.space/ontology#commentDate">comment date</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#commentText" title="https://devtoolkit.space/ontology#commentText">comment text</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#commentUser" title="https://devtoolkit.space/ontology#commentUser">comment user</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasComment" title="https://devtoolkit.space/ontology#hasComment">has comment</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="PricingModel">
+  <h3>Pricing Model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#PricingModel</p>
+  <div class="comment">
+   <span class="markdown">Pricing model for a Resource (e.g., Free, Paid, Freemium, Open Source).</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasPricingModel" title="https://devtoolkit.space/ontology#hasPricingModel">has pricing model</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#Free" title="https://devtoolkit.space/ontology#Free">Free</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Freemium" title="https://devtoolkit.space/ontology#Freemium">Freemium</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#OpenSource" title="https://devtoolkit.space/ontology#OpenSource">Open Source</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Paid" title="https://devtoolkit.space/ontology#Paid">Paid</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ProjectType">
+  <h3>Project Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#ProjectType</p>
+  <div class="comment">
+   <span class="markdown">Type of project behind the resource (e.g., Official, Community, Personal).</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasProjectType" title="https://devtoolkit.space/ontology#hasProjectType">has project type</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#Community" title="https://devtoolkit.space/ontology#Community">Community</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Official" title="https://devtoolkit.space/ontology#Official">Official</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Personal" title="https://devtoolkit.space/ontology#Personal">Personal</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Resource">
+  <h3>Resource<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Resource</p>
+  <div class="comment">
+   <span class="markdown">A development resource (tool, framework, library, API, etc.) presented in DevToolkit.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#author" title="https://devtoolkit.space/ontology#author">author</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#createdAt" title="https://devtoolkit.space/ontology#createdAt">created at</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#description" title="https://devtoolkit.space/ontology#description">description</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasCategory" title="https://devtoolkit.space/ontology#hasCategory">has category</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasComment" title="https://devtoolkit.space/ontology#hasComment">has comment</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasPricingModel" title="https://devtoolkit.space/ontology#hasPricingModel">has pricing model</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasProjectType" title="https://devtoolkit.space/ontology#hasProjectType">has project type</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasTag" title="https://devtoolkit.space/ontology#hasTag">has tag</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isFeatured" title="https://devtoolkit.space/ontology#isFeatured">is featured</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isMobileFriendly" title="https://devtoolkit.space/ontology#isMobileFriendly">is mobile friendly</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#logoUrl" title="https://devtoolkit.space/ontology#logoUrl">logo URL</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#rating" title="https://devtoolkit.space/ontology#rating">rating</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#title" title="https://devtoolkit.space/ontology#title">title</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#updatedAt" title="https://devtoolkit.space/ontology#updatedAt">updated at</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#websiteUrl" title="https://devtoolkit.space/ontology#websiteUrl">website URL</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#hasCategory" title="https://devtoolkit.space/ontology#hasCategory">has category</a></li>
+  <li><a href="#hasComment" title="https://devtoolkit.space/ontology#hasComment">has comment</a></li>
+  <li><a href="#hasPricingModel" title="https://devtoolkit.space/ontology#hasPricingModel">has pricing model</a></li>
+  <li><a href="#hasProjectType" title="https://devtoolkit.space/ontology#hasProjectType">has project type</a></li>
+ </ul>
+ <div class="entity" id="hasCategory">
+  <h3>has category<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#hasCategory</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasComment">
+  <h3>has comment<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#hasComment</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#Comment" title="https://devtoolkit.space/ontology#Comment">Comment</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasPricingModel">
+  <h3>has pricing model<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#hasPricingModel</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasProjectType">
+  <h3>has project type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#hasProjectType</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#ProjectType" title="https://devtoolkit.space/ontology#ProjectType">Project Type</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+ <ul class="hlist">
+  <li><a href="#author" title="https://devtoolkit.space/ontology#author">author</a></li>
+  <li><a href="#commentDate" title="https://devtoolkit.space/ontology#commentDate">comment date</a></li>
+  <li><a href="#commentText" title="https://devtoolkit.space/ontology#commentText">comment text</a></li>
+  <li><a href="#commentUser" title="https://devtoolkit.space/ontology#commentUser">comment user</a></li>
+  <li><a href="#createdAt" title="https://devtoolkit.space/ontology#createdAt">created at</a></li>
+  <li><a href="#description" title="https://devtoolkit.space/ontology#description">description</a></li>
+  <li><a href="#hasTag" title="https://devtoolkit.space/ontology#hasTag">has tag</a></li>
+  <li><a href="#isFeatured" title="https://devtoolkit.space/ontology#isFeatured">is featured</a></li>
+  <li><a href="#isMobileFriendly" title="https://devtoolkit.space/ontology#isMobileFriendly">is mobile friendly</a></li>
+  <li><a href="#logoUrl" title="https://devtoolkit.space/ontology#logoUrl">logo URL</a></li>
+  <li><a href="#rating" title="https://devtoolkit.space/ontology#rating">rating</a></li>
+  <li><a href="#title" title="https://devtoolkit.space/ontology#title">title</a></li>
+  <li><a href="#updatedAt" title="https://devtoolkit.space/ontology#updatedAt">updated at</a></li>
+  <li><a href="#websiteUrl" title="https://devtoolkit.space/ontology#websiteUrl">website URL</a></li>
+ </ul>
+ <div class="entity" id="author">
+  <h3>author<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#author</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="commentDate">
+  <h3>comment date<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#commentDate</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Comment" title="https://devtoolkit.space/ontology#Comment">Comment</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="commentText">
+  <h3>comment text<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#commentText</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Comment" title="https://devtoolkit.space/ontology#Comment">Comment</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="commentUser">
+  <h3>comment user<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#commentUser</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Comment" title="https://devtoolkit.space/ontology#Comment">Comment</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="createdAt">
+  <h3>created at<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#createdAt</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="description">
+  <h3>description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#description</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasTag">
+  <h3>has tag<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#hasTag</p>
+  <div class="comment">
+   <span class="markdown">Simple string tags (alternatively, model tags as SKOS concepts if you need hierarchy).</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isFeatured">
+  <h3>is featured<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#isFeatured</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="isMobileFriendly">
+  <h3>is mobile friendly<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#isMobileFriendly</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="logoUrl">
+  <h3>logo URL<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#logoUrl</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="rating">
+  <h3>rating<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#rating</p>
+  <div class="comment">
+   <span class="markdown">Allowed range 0..5 (enforced at application or SHACL level).</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="title">
+  <h3>title<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#title</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="updatedAt">
+  <h3>updated at<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#updatedAt</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="websiteUrl">
+  <h3>website URL<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#websiteUrl</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Resource" title="https://devtoolkit.space/ontology#Resource">Resource</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#anyURI" target="_blank" title="http://www.w3.org/2001/XMLSchema#anyURI">any U R I</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
+ <h3 id="namedindividuals" class="list">Named Individuals</h3>
+ <ul class="hlist">
+  <li><a href="#Accessibility" title="https://devtoolkit.space/ontology#Accessibility">Accessibility</a></li>
+  <li><a href="#AIML" title="https://devtoolkit.space/ontology#AIML">AI/ML</a></li>
+  <li><a href="#APIs" title="https://devtoolkit.space/ontology#APIs">APIs</a></li>
+  <li><a href="#Backend" title="https://devtoolkit.space/ontology#Backend">Backend</a></li>
+  <li><a href="#Community" title="https://devtoolkit.space/ontology#Community">Community</a></li>
+  <li><a href="#CSS" title="https://devtoolkit.space/ontology#CSS">CSS</a></li>
+  <li><a href="#Design" title="https://devtoolkit.space/ontology#Design">Design</a></li>
+  <li><a href="#Development" title="https://devtoolkit.space/ontology#Development">Development</a></li>
+  <li><a href="#DevOps" title="https://devtoolkit.space/ontology#DevOps">DevOps</a></li>
+  <li><a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a></li>
+  <li><a href="#Frameworks" title="https://devtoolkit.space/ontology#Frameworks">Frameworks</a></li>
+  <li><a href="#Free" title="https://devtoolkit.space/ontology#Free">Free</a></li>
+  <li><a href="#Freemium" title="https://devtoolkit.space/ontology#Freemium">Freemium</a></li>
+  <li><a href="#Frontend" title="https://devtoolkit.space/ontology#Frontend">Frontend</a></li>
+  <li><a href="#Fullstack" title="https://devtoolkit.space/ontology#Fullstack">Fullstack</a></li>
+  <li><a href="#HTML" title="https://devtoolkit.space/ontology#HTML">HTML</a></li>
+  <li><a href="#JavaScript" title="https://devtoolkit.space/ontology#JavaScript">JavaScript</a></li>
+  <li><a href="#Official" title="https://devtoolkit.space/ontology#Official">Official</a></li>
+  <li><a href="#OpenSource" title="https://devtoolkit.space/ontology#OpenSource">Open Source</a></li>
+  <li><a href="#Paid" title="https://devtoolkit.space/ontology#Paid">Paid</a></li>
+  <li><a href="#Personal" title="https://devtoolkit.space/ontology#Personal">Personal</a></li>
+  <li><a href="#Productivity" title="https://devtoolkit.space/ontology#Productivity">Productivity</a></li>
+  <li><a href="#Security" title="https://devtoolkit.space/ontology#Security">Security</a></li>
+  <li><a href="#Testing" title="https://devtoolkit.space/ontology#Testing">Testing</a></li>
+  <li><a href="#TypeScript" title="https://devtoolkit.space/ontology#TypeScript">TypeScript</a></li>
+  <li><a href="#UIUX" title="https://devtoolkit.space/ontology#UIUX">UI/UX</a></li>
+  <li><a href="#VersionControl" title="https://devtoolkit.space/ontology#VersionControl">Version Control</a></li>
+ </ul>
+ <div class="entity" id="Accessibility">
+  <h3>Accessibility<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Accessibility</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Accessibility"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="AIML">
+  <h3>AI/ML<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#AIML</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"AI/ML"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="APIs">
+  <h3>APIs<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#APIs</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"APIs"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Backend">
+  <h3>Backend<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Backend</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Backend"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Community">
+  <h3>Community<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Community</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#ProjectType" title="https://devtoolkit.space/ontology#ProjectType">Project Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="CSS">
+  <h3>CSS<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#CSS</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"CSS"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Design">
+  <h3>Design<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Design</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Design"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Development">
+  <h3>Development<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Development</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Development"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="DevOps">
+  <h3>DevOps<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#DevOps</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"DevOps"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="CategoryScheme">
+  <h3>DevToolkit Categories<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#CategoryScheme</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"DevToolkit Categories"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Frameworks">
+  <h3>Frameworks<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Frameworks</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Frameworks"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Free">
+  <h3>Free<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Free</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Freemium">
+  <h3>Freemium<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Freemium</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Frontend">
+  <h3>Frontend<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Frontend</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Frontend"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Fullstack">
+  <h3>Fullstack<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Fullstack</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Fullstack"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="HTML">
+  <h3>HTML<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#HTML</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"HTML"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="JavaScript">
+  <h3>JavaScript<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#JavaScript</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"JavaScript"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Official">
+  <h3>Official<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Official</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#ProjectType" title="https://devtoolkit.space/ontology#ProjectType">Project Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="OpenSource">
+  <h3>Open Source<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#OpenSource</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Paid">
+  <h3>Paid<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Paid</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#PricingModel" title="https://devtoolkit.space/ontology#PricingModel">Pricing Model</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Personal">
+  <h3>Personal<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Personal</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#ProjectType" title="https://devtoolkit.space/ontology#ProjectType">Project Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Productivity">
+  <h3>Productivity<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Productivity</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Productivity"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Security">
+  <h3>Security<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Security</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Security"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Testing">
+  <h3>Testing<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#Testing</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Testing"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="TypeScript">
+  <h3>TypeScript<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#TypeScript</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"TypeScript"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="UIUX">
+  <h3>UI/UX<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#UIUX</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"UI/UX"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="VersionControl">
+  <h3>Version Control<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://devtoolkit.space/ontology#VersionControl</p>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Category" title="https://devtoolkit.space/ontology#Category">Category</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#CategoryScheme" title="https://devtoolkit.space/ontology#CategoryScheme">DevToolkit Categories</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Version Control"</span>
+   </dd>
+  </dl>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals <br/>
+</div>
+</div>
+</div>
+    
+
+<!--REFERENCES SECTION-->
+  <div id="references">
+<h2 id="ref" class="list">References <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+Add your references here. It is recommended to have them as a list.</span>
+
+</div>
+<div id="acknowledgments">
+<h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>
+The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Peroni</a> for developing <a href="http://www.essepuntato.it/lode">LODE</a>, a Live OWL Documentation Environment, which is used for representing the Cross Referencing Section of this document and <a href="https://w3id.org/people/dgarijo">Daniel Garijo</a> for developing <a href="https://github.com/dgarijo/Widoco">Widoco</a>, the program used to create the template used in this documentation.</p>
+</div>
+
+
+</div>
+</body>
+</html>

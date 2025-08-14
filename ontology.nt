@@ -1,0 +1,425 @@
+<https://devtoolkit.space/ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://devtoolkit.space/ontology> <http://www.w3.org/2002/07/owl#versionIRI> <https://devtoolkit.space/ontology/1.0.0> .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/created> "2025-08-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/creator> _:genid1 .
+_:genid1 <http://xmlns.com/foaf/0.1/name> "Christel Hamers" .
+_:genid1 <http://xmlns.com/foaf/0.1/mbox> <mailto:christel@devtoolkit.space> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/description> "An ontology for describing developer tools and resources (e.g., categories, pricing models, tags, and user feedback) used by the DevToolkit app."@en .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/language> "en" .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/modified> "2025-08-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/publisher> "DevToolkit"@en .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/rights> "© 2025 DevToolkit"@en .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/source> <https://github.com/chamers/devtoolkit-ontology> .
+<https://devtoolkit.space/ontology> <http://purl.org/dc/terms/title> "DevToolkit Ontology"@en .
+<https://devtoolkit.space/ontology> <http://purl.org/vocab/vann/preferredNamespacePrefix> "dtool" .
+<https://devtoolkit.space/ontology> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://devtoolkit.space/ontology#" .
+<https://devtoolkit.space/ontology> <http://www.w3.org/2000/01/rdf-schema#label> "DevToolkit Ontology"@en .
+<https://devtoolkit.space/ontology> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://devtoolkit.space/> .
+<https://devtoolkit.space/ontology> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/language
+<http://purl.org/dc/terms/language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/rights
+<http://purl.org/dc/terms/rights> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#inScheme
+<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#prefLabel
+<http://www.w3.org/2004/02/skos/core#prefLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/mbox
+<http://xmlns.com/foaf/0.1/mbox> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# https://devtoolkit.space/ontology#hasCategory
+<https://devtoolkit.space/ontology#hasCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://devtoolkit.space/ontology#hasCategory> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#hasCategory> <http://www.w3.org/2000/01/rdf-schema#range> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#hasCategory> <http://www.w3.org/2000/01/rdf-schema#label> "has category" .
+# 
+# https://devtoolkit.space/ontology#hasComment
+<https://devtoolkit.space/ontology#hasComment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://devtoolkit.space/ontology#hasComment> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#hasComment> <http://www.w3.org/2000/01/rdf-schema#range> <https://devtoolkit.space/ontology#Comment> .
+<https://devtoolkit.space/ontology#hasComment> <http://www.w3.org/2000/01/rdf-schema#label> "has comment" .
+# 
+# https://devtoolkit.space/ontology#hasPricingModel
+<https://devtoolkit.space/ontology#hasPricingModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://devtoolkit.space/ontology#hasPricingModel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#hasPricingModel> <http://www.w3.org/2000/01/rdf-schema#range> <https://devtoolkit.space/ontology#PricingModel> .
+<https://devtoolkit.space/ontology#hasPricingModel> <http://www.w3.org/2000/01/rdf-schema#label> "has pricing model" .
+# 
+# https://devtoolkit.space/ontology#hasProjectType
+<https://devtoolkit.space/ontology#hasProjectType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://devtoolkit.space/ontology#hasProjectType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#hasProjectType> <http://www.w3.org/2000/01/rdf-schema#range> <https://devtoolkit.space/ontology#ProjectType> .
+<https://devtoolkit.space/ontology#hasProjectType> <http://www.w3.org/2000/01/rdf-schema#label> "has project type" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# https://devtoolkit.space/ontology#author
+<https://devtoolkit.space/ontology#author> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#author> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#author> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://devtoolkit.space/ontology#author> <http://www.w3.org/2000/01/rdf-schema#label> "author" .
+# 
+# https://devtoolkit.space/ontology#commentDate
+<https://devtoolkit.space/ontology#commentDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#commentDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Comment> .
+<https://devtoolkit.space/ontology#commentDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://devtoolkit.space/ontology#commentDate> <http://www.w3.org/2000/01/rdf-schema#label> "comment date" .
+# 
+# https://devtoolkit.space/ontology#commentText
+<https://devtoolkit.space/ontology#commentText> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#commentText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Comment> .
+<https://devtoolkit.space/ontology#commentText> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://devtoolkit.space/ontology#commentText> <http://www.w3.org/2000/01/rdf-schema#label> "comment text" .
+# 
+# https://devtoolkit.space/ontology#commentUser
+<https://devtoolkit.space/ontology#commentUser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#commentUser> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Comment> .
+<https://devtoolkit.space/ontology#commentUser> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://devtoolkit.space/ontology#commentUser> <http://www.w3.org/2000/01/rdf-schema#label> "comment user" .
+# 
+# https://devtoolkit.space/ontology#createdAt
+<https://devtoolkit.space/ontology#createdAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#createdAt> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#createdAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://devtoolkit.space/ontology#createdAt> <http://www.w3.org/2000/01/rdf-schema#label> "created at" .
+# 
+# https://devtoolkit.space/ontology#description
+<https://devtoolkit.space/ontology#description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#description> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://devtoolkit.space/ontology#description> <http://www.w3.org/2000/01/rdf-schema#label> "description" .
+# 
+# https://devtoolkit.space/ontology#hasTag
+<https://devtoolkit.space/ontology#hasTag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#hasTag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#hasTag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://devtoolkit.space/ontology#hasTag> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple string tags (alternatively, model tags as SKOS concepts if you need hierarchy)." .
+<https://devtoolkit.space/ontology#hasTag> <http://www.w3.org/2000/01/rdf-schema#label> "has tag" .
+# 
+# https://devtoolkit.space/ontology#isFeatured
+<https://devtoolkit.space/ontology#isFeatured> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#isFeatured> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#isFeatured> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://devtoolkit.space/ontology#isFeatured> <http://www.w3.org/2000/01/rdf-schema#label> "is featured" .
+# 
+# https://devtoolkit.space/ontology#isMobileFriendly
+<https://devtoolkit.space/ontology#isMobileFriendly> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#isMobileFriendly> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#isMobileFriendly> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://devtoolkit.space/ontology#isMobileFriendly> <http://www.w3.org/2000/01/rdf-schema#label> "is mobile friendly" .
+# 
+# https://devtoolkit.space/ontology#logoUrl
+<https://devtoolkit.space/ontology#logoUrl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#logoUrl> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#logoUrl> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://devtoolkit.space/ontology#logoUrl> <http://www.w3.org/2000/01/rdf-schema#label> "logo URL" .
+# 
+# https://devtoolkit.space/ontology#rating
+<https://devtoolkit.space/ontology#rating> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#rating> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#rating> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://devtoolkit.space/ontology#rating> <http://www.w3.org/2000/01/rdf-schema#comment> "Allowed range 0..5 (enforced at application or SHACL level)." .
+<https://devtoolkit.space/ontology#rating> <http://www.w3.org/2000/01/rdf-schema#label> "rating" .
+# 
+# https://devtoolkit.space/ontology#title
+<https://devtoolkit.space/ontology#title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#title> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#title> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://devtoolkit.space/ontology#title> <http://www.w3.org/2000/01/rdf-schema#label> "title" .
+# 
+# https://devtoolkit.space/ontology#updatedAt
+<https://devtoolkit.space/ontology#updatedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#updatedAt> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#updatedAt> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://devtoolkit.space/ontology#updatedAt> <http://www.w3.org/2000/01/rdf-schema#label> "updated at" .
+# 
+# https://devtoolkit.space/ontology#websiteUrl
+<https://devtoolkit.space/ontology#websiteUrl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://devtoolkit.space/ontology#websiteUrl> <http://www.w3.org/2000/01/rdf-schema#domain> <https://devtoolkit.space/ontology#Resource> .
+<https://devtoolkit.space/ontology#websiteUrl> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://devtoolkit.space/ontology#websiteUrl> <http://www.w3.org/2000/01/rdf-schema#label> "website URL" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2004/02/skos/core#Concept
+<http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://www.w3.org/2004/02/skos/core#ConceptScheme
+<http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# http://xmlns.com/foaf/0.1/Person
+# 
+# https://devtoolkit.space/ontology#Category
+<https://devtoolkit.space/ontology#Category> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://devtoolkit.space/ontology#Category> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://devtoolkit.space/ontology#Category> <http://www.w3.org/2000/01/rdf-schema#comment> "A topical category for a Resource." .
+<https://devtoolkit.space/ontology#Category> <http://www.w3.org/2000/01/rdf-schema#label> "Category" .
+# 
+# https://devtoolkit.space/ontology#Comment
+<https://devtoolkit.space/ontology#Comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://devtoolkit.space/ontology#Comment> <http://www.w3.org/2000/01/rdf-schema#comment> "A user comment attached to a Resource." .
+<https://devtoolkit.space/ontology#Comment> <http://www.w3.org/2000/01/rdf-schema#label> "Comment" .
+# 
+# https://devtoolkit.space/ontology#PricingModel
+<https://devtoolkit.space/ontology#PricingModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://devtoolkit.space/ontology#PricingModel> <http://www.w3.org/2000/01/rdf-schema#comment> "Pricing model for a Resource (e.g., Free, Paid, Freemium, Open Source)." .
+<https://devtoolkit.space/ontology#PricingModel> <http://www.w3.org/2000/01/rdf-schema#label> "Pricing Model" .
+# 
+# https://devtoolkit.space/ontology#ProjectType
+<https://devtoolkit.space/ontology#ProjectType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://devtoolkit.space/ontology#ProjectType> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of project behind the resource (e.g., Official, Community, Personal)." .
+<https://devtoolkit.space/ontology#ProjectType> <http://www.w3.org/2000/01/rdf-schema#label> "Project Type" .
+# 
+# https://devtoolkit.space/ontology#Resource
+<https://devtoolkit.space/ontology#Resource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://devtoolkit.space/ontology#Resource> <http://www.w3.org/2000/01/rdf-schema#comment> "A development resource (tool, framework, library, API, etc.) presented in DevToolkit." .
+<https://devtoolkit.space/ontology#Resource> <http://www.w3.org/2000/01/rdf-schema#label> "Resource" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# https://devtoolkit.space/ontology#AIML
+<https://devtoolkit.space/ontology#AIML> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#AIML> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#AIML> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#AIML> <http://www.w3.org/2004/02/skos/core#prefLabel> "AI/ML" .
+# 
+# https://devtoolkit.space/ontology#APIs
+<https://devtoolkit.space/ontology#APIs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#APIs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#APIs> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#APIs> <http://www.w3.org/2004/02/skos/core#prefLabel> "APIs" .
+# 
+# https://devtoolkit.space/ontology#Accessibility
+<https://devtoolkit.space/ontology#Accessibility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Accessibility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Accessibility> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Accessibility> <http://www.w3.org/2004/02/skos/core#prefLabel> "Accessibility" .
+# 
+# https://devtoolkit.space/ontology#Backend
+<https://devtoolkit.space/ontology#Backend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Backend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Backend> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Backend> <http://www.w3.org/2004/02/skos/core#prefLabel> "Backend" .
+# 
+# https://devtoolkit.space/ontology#CSS
+<https://devtoolkit.space/ontology#CSS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#CSS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#CSS> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#CSS> <http://www.w3.org/2004/02/skos/core#prefLabel> "CSS" .
+# 
+# https://devtoolkit.space/ontology#CategoryScheme
+<https://devtoolkit.space/ontology#CategoryScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#CategoryScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://devtoolkit.space/ontology#CategoryScheme> <http://www.w3.org/2004/02/skos/core#prefLabel> "DevToolkit Categories" .
+# 
+# https://devtoolkit.space/ontology#Community
+<https://devtoolkit.space/ontology#Community> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Community> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#ProjectType> .
+<https://devtoolkit.space/ontology#Community> <http://www.w3.org/2000/01/rdf-schema#label> "Community" .
+# 
+# https://devtoolkit.space/ontology#Design
+<https://devtoolkit.space/ontology#Design> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Design> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Design> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Design> <http://www.w3.org/2004/02/skos/core#prefLabel> "Design" .
+# 
+# https://devtoolkit.space/ontology#DevOps
+<https://devtoolkit.space/ontology#DevOps> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#DevOps> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#DevOps> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#DevOps> <http://www.w3.org/2004/02/skos/core#prefLabel> "DevOps" .
+# 
+# https://devtoolkit.space/ontology#Development
+<https://devtoolkit.space/ontology#Development> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Development> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Development> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Development> <http://www.w3.org/2004/02/skos/core#prefLabel> "Development" .
+# 
+# https://devtoolkit.space/ontology#Frameworks
+<https://devtoolkit.space/ontology#Frameworks> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Frameworks> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Frameworks> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Frameworks> <http://www.w3.org/2004/02/skos/core#prefLabel> "Frameworks" .
+# 
+# https://devtoolkit.space/ontology#Free
+<https://devtoolkit.space/ontology#Free> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Free> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#PricingModel> .
+<https://devtoolkit.space/ontology#Free> <http://www.w3.org/2000/01/rdf-schema#label> "Free" .
+# 
+# https://devtoolkit.space/ontology#Freemium
+<https://devtoolkit.space/ontology#Freemium> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Freemium> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#PricingModel> .
+<https://devtoolkit.space/ontology#Freemium> <http://www.w3.org/2000/01/rdf-schema#label> "Freemium" .
+# 
+# https://devtoolkit.space/ontology#Frontend
+<https://devtoolkit.space/ontology#Frontend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Frontend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Frontend> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Frontend> <http://www.w3.org/2004/02/skos/core#prefLabel> "Frontend" .
+# 
+# https://devtoolkit.space/ontology#Fullstack
+<https://devtoolkit.space/ontology#Fullstack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Fullstack> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Fullstack> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Fullstack> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fullstack" .
+# 
+# https://devtoolkit.space/ontology#HTML
+<https://devtoolkit.space/ontology#HTML> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#HTML> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#HTML> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#HTML> <http://www.w3.org/2004/02/skos/core#prefLabel> "HTML" .
+# 
+# https://devtoolkit.space/ontology#JavaScript
+<https://devtoolkit.space/ontology#JavaScript> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#JavaScript> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#JavaScript> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#JavaScript> <http://www.w3.org/2004/02/skos/core#prefLabel> "JavaScript" .
+# 
+# https://devtoolkit.space/ontology#Official
+<https://devtoolkit.space/ontology#Official> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Official> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#ProjectType> .
+<https://devtoolkit.space/ontology#Official> <http://www.w3.org/2000/01/rdf-schema#label> "Official" .
+# 
+# https://devtoolkit.space/ontology#OpenSource
+<https://devtoolkit.space/ontology#OpenSource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#OpenSource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#PricingModel> .
+<https://devtoolkit.space/ontology#OpenSource> <http://www.w3.org/2000/01/rdf-schema#label> "Open Source" .
+# 
+# https://devtoolkit.space/ontology#Paid
+<https://devtoolkit.space/ontology#Paid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Paid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#PricingModel> .
+<https://devtoolkit.space/ontology#Paid> <http://www.w3.org/2000/01/rdf-schema#label> "Paid" .
+# 
+# https://devtoolkit.space/ontology#Personal
+<https://devtoolkit.space/ontology#Personal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Personal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#ProjectType> .
+<https://devtoolkit.space/ontology#Personal> <http://www.w3.org/2000/01/rdf-schema#label> "Personal" .
+# 
+# https://devtoolkit.space/ontology#Productivity
+<https://devtoolkit.space/ontology#Productivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Productivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Productivity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Productivity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Productivity" .
+# 
+# https://devtoolkit.space/ontology#Security
+<https://devtoolkit.space/ontology#Security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Security> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Security> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Security> <http://www.w3.org/2004/02/skos/core#prefLabel> "Security" .
+# 
+# https://devtoolkit.space/ontology#Testing
+<https://devtoolkit.space/ontology#Testing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#Testing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#Testing> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#Testing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Testing" .
+# 
+# https://devtoolkit.space/ontology#TypeScript
+<https://devtoolkit.space/ontology#TypeScript> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#TypeScript> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#TypeScript> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#TypeScript> <http://www.w3.org/2004/02/skos/core#prefLabel> "TypeScript" .
+# 
+# https://devtoolkit.space/ontology#UIUX
+<https://devtoolkit.space/ontology#UIUX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#UIUX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#UIUX> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#UIUX> <http://www.w3.org/2004/02/skos/core#prefLabel> "UI/UX" .
+# 
+# https://devtoolkit.space/ontology#VersionControl
+<https://devtoolkit.space/ontology#VersionControl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://devtoolkit.space/ontology#VersionControl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://devtoolkit.space/ontology#Category> .
+<https://devtoolkit.space/ontology#VersionControl> <http://www.w3.org/2004/02/skos/core#inScheme> <https://devtoolkit.space/ontology#CategoryScheme> .
+<https://devtoolkit.space/ontology#VersionControl> <http://www.w3.org/2004/02/skos/core#prefLabel> "Version Control" .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

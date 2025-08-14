@@ -1,0 +1,1070 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "https://devtoolkit.space/ontology", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://xmlns.com/foaf/0.1", "http://www.w3.org/2004/02/skos/core" ],
+    "title" : {
+      "en" : "DevToolkit Ontology"
+    },
+    "iri" : "https://devtoolkit.space/ontology",
+    "version" : "1.0.0",
+    "author" : [ "_:genid2147483650" ],
+    "description" : {
+      "en" : "An ontology for describing developer tools and resources (e.g., categories, pricing models, tags, and user feedback) used by the DevToolkit app."
+    },
+    "labels" : {
+      "en" : "DevToolkit Ontology"
+    },
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "_:genid2147483650",
+        "type" : "label"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2025-08-14",
+        "type" : "label"
+      } ],
+      "language" : [ {
+        "identifier" : "language",
+        "language" : "undefined",
+        "value" : "en",
+        "type" : "label"
+      } ],
+      "source" : [ {
+        "identifier" : "source",
+        "language" : "undefined",
+        "value" : "https://github.com/chamers/devtoolkit-ontology",
+        "type" : "iri"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.0.0",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "DevToolkit Ontology",
+        "type" : "label"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://devtoolkit.space/",
+        "type" : "iri"
+      } ],
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0/",
+        "type" : "iri"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "dtool",
+        "type" : "label"
+      } ],
+      "rights" : [ {
+        "identifier" : "rights",
+        "language" : "en",
+        "value" : "© 2025 DevToolkit",
+        "type" : "label"
+      } ],
+      "publisher" : [ {
+        "identifier" : "publisher",
+        "language" : "en",
+        "value" : "DevToolkit",
+        "type" : "label"
+      } ],
+      "modified" : [ {
+        "identifier" : "modified",
+        "language" : "undefined",
+        "value" : "2025-08-14",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "https://devtoolkit.space/ontology#",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "10",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "29",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "4",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "6",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2004/02/skos/core#Concept",
+    "baseIri" : "http://www.w3.org/2004/02/skos/core",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Concept"
+    },
+    "subClasses" : [ "1" ],
+    "attributes" : [ "external" ],
+    "id" : "0"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#PricingModel",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "PricingModel",
+      "undefined" : "Pricing Model"
+    },
+    "individuals" : [ {
+      "iri" : "https://devtoolkit.space/ontology#OpenSource",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "OpenSource",
+        "undefined" : "Open Source"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Free",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "Free",
+        "undefined" : "Free"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Paid",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "Paid",
+        "undefined" : "Paid"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Freemium",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "Freemium",
+        "undefined" : "Freemium"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Pricing model for a Resource (e.g., Free, Paid, Freemium, Open Source)."
+    },
+    "id" : "7"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#Category",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Category",
+      "undefined" : "Category"
+    },
+    "individuals" : [ {
+      "iri" : "https://devtoolkit.space/ontology#Accessibility",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Accessibility",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Accessibility"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Fullstack",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Fullstack",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Fullstack"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Testing",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Testing",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Testing"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#VersionControl",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Version Control",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "VersionControl"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#AIML",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "AI/ML",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "AIML"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Development",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Development",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Development"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Productivity",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Productivity",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Productivity"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#CSS",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "CSS",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "CSS"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#TypeScript",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "TypeScript",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "TypeScript"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Frameworks",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Frameworks",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Frameworks"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#UIUX",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "UI/UX",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "UIUX"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#JavaScript",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "JavaScript",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "JavaScript"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#DevOps",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "DevOps",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "DevOps"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Backend",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Backend",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Backend"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Security",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Security",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Security"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Design",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Design",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Design"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#HTML",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "HTML",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "HTML"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Frontend",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "Frontend",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Frontend"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#APIs",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://devtoolkit.space/ontology#CategoryScheme",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "APIs",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "APIs"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "A topical category for a Resource."
+    },
+    "id" : "1",
+    "superClasses" : [ "0" ]
+  }, {
+    "iri" : "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+    "baseIri" : "http://www.w3.org/2004/02/skos/core",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ConceptScheme"
+    },
+    "individuals" : [ {
+      "iri" : "https://devtoolkit.space/ontology#CategoryScheme",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "undefined",
+          "value" : "DevToolkit Categories",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "CategoryScheme"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "8"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "16",
+    "label" : {
+      "IRI-based" : "anyURI"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "17",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://xmlns.com/foaf/0.1/Person",
+    "baseIri" : "http://xmlns.com/foaf/0.1",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Person"
+    },
+    "attributes" : [ "external" ],
+    "id" : "18"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "10",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#Comment",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Comment",
+      "undefined" : "Comment"
+    },
+    "comment" : {
+      "undefined" : "A user comment attached to a Resource."
+    },
+    "id" : "23"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "14",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "29",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "4",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "6",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "30",
+    "label" : {
+      "IRI-based" : "anyURI"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#ProjectType",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ProjectType",
+      "undefined" : "Project Type"
+    },
+    "individuals" : [ {
+      "iri" : "https://devtoolkit.space/ontology#Official",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "Official",
+        "undefined" : "Official"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Community",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "Community",
+        "undefined" : "Community"
+      }
+    }, {
+      "iri" : "https://devtoolkit.space/ontology#Personal",
+      "baseIri" : "https://devtoolkit.space/ontology",
+      "labels" : {
+        "IRI-based" : "Personal",
+        "undefined" : "Personal"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Type of project behind the resource (e.g., Official, Community, Personal)."
+    },
+    "id" : "12"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#Resource",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Resource",
+      "undefined" : "Resource"
+    },
+    "comment" : {
+      "undefined" : "A development resource (tool, framework, library, API, etc.) presented in DevToolkit."
+    },
+    "id" : "3"
+  } ],
+  "property" : [ {
+    "id" : "2",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "5",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "9",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "11",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "13",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "15",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "22",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "24",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "26",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "31",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "32",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "35",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "36",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "37",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "38",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "39",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "40",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://devtoolkit.space/ontology#hasTag",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "hasTag",
+      "undefined" : "has tag"
+    },
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Simple string tags (alternatively, model tags as SKOS concepts if you need hierarchy)."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "2"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#isFeatured",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "6",
+    "label" : {
+      "IRI-based" : "isFeatured",
+      "undefined" : "is featured"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "5"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#title",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "title",
+      "undefined" : "title"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "9"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#hasProjectType",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "hasProjectType",
+      "undefined" : "has project type"
+    },
+    "domain" : "3",
+    "attributes" : [ "object" ],
+    "id" : "11"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#createdAt",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "createdAt",
+      "undefined" : "created at"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "13"
+  }, {
+    "range" : "0",
+    "domain" : "1",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "15"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#isMobileFriendly",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "isMobileFriendly",
+      "undefined" : "is mobile friendly"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "20"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#hasCategory",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "hasCategory",
+      "undefined" : "has category"
+    },
+    "domain" : "3",
+    "attributes" : [ "object" ],
+    "id" : "22"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#author",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "author",
+      "undefined" : "author"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "24"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#commentUser",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "commentUser",
+      "undefined" : "comment user"
+    },
+    "domain" : "23",
+    "attributes" : [ "datatype" ],
+    "id" : "26"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#websiteUrl",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "websiteUrl",
+      "undefined" : "website URL"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "31"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#commentDate",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "commentDate",
+      "undefined" : "comment date"
+    },
+    "domain" : "23",
+    "attributes" : [ "datatype" ],
+    "id" : "32"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#commentText",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "commentText",
+      "undefined" : "comment text"
+    },
+    "domain" : "23",
+    "attributes" : [ "datatype" ],
+    "id" : "34"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#updatedAt",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "updatedAt",
+      "undefined" : "updated at"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "35"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#logoUrl",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "logoUrl",
+      "undefined" : "logo URL"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "36"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#hasComment",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "hasComment",
+      "undefined" : "has comment"
+    },
+    "domain" : "3",
+    "attributes" : [ "object" ],
+    "id" : "37"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#description",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "description",
+      "undefined" : "description"
+    },
+    "domain" : "3",
+    "attributes" : [ "datatype" ],
+    "id" : "38"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#rating",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "rating",
+      "undefined" : "rating"
+    },
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "Allowed range 0..5 (enforced at application or SHACL level)."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "39"
+  }, {
+    "iri" : "https://devtoolkit.space/ontology#hasPricingModel",
+    "baseIri" : "https://devtoolkit.space/ontology",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "hasPricingModel",
+      "undefined" : "has pricing model"
+    },
+    "domain" : "3",
+    "attributes" : [ "object" ],
+    "id" : "40"
+  } ]
+}

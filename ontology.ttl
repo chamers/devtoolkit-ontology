@@ -1,0 +1,216 @@
+
+@prefix :        <https://devtoolkit.space/ontology#> .
+@prefix dtool:    <https://devtoolkit.space/ontology#> .
+@prefix dtools:   <https://devtoolkit.space/schema#> .   # alias if you prefer a schema namespace
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+
+################################################################################
+# Ontology header
+################################################################################
+<https://devtoolkit.space/ontology>
+    a owl:Ontology ;
+    rdfs:label "DevToolkit Ontology"@en ;
+    dcterms:title "DevToolkit Ontology"@en ;
+    dcterms:description "An ontology for describing developer tools and resources (e.g., categories, pricing models, tags, and user feedback) used by the DevToolkit app."@en ;
+
+    # Versioning
+    owl:versionInfo "1.0.0" ;
+    owl:versionIRI <https://devtoolkit.space/ontology/1.0.0> ;
+
+    # Licensing & provenance
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:rights "© 2025 DevToolkit"@en ;
+    dcterms:creator [
+        a foaf:Person ;
+        foaf:name "Christel Hamers" ;
+        foaf:mbox <mailto:christel@devtoolkit.space>
+    ] ;
+    dcterms:created  "2025-08-14"^^xsd:date ;
+    dcterms:modified "2025-08-14"^^xsd:date ;
+
+    # Useful pointers
+    dcterms:publisher "DevToolkit"@en ;
+    dcterms:source <https://github.com/chamers/devtoolkit-ontology> ;
+    rdfs:seeAlso <https://devtoolkit.space/> ;
+
+    # VANN: namespace guidance for publishers & doc generators
+    vann:preferredNamespacePrefix "dtool" ;
+    vann:preferredNamespaceUri    "https://devtoolkit.space/ontology#" ;
+
+    # Optional: declare languages your docs may use
+    dcterms:language "en" .
+
+################################################################################
+# Core classes
+################################################################################
+dtool:Resource a owl:Class ;
+  rdfs:label "Resource" ;
+  rdfs:comment "A development resource (tool, framework, library, API, etc.) presented in DevToolkit." .
+
+dtool:Comment a owl:Class ;
+  rdfs:label "Comment" ;
+  rdfs:comment "A user comment attached to a Resource." .
+
+# Controlled vocabularies modeled as classes with individuals (enums)
+dtool:PricingModel a owl:Class ;
+  rdfs:label "Pricing Model" ;
+  rdfs:comment "Pricing model for a Resource (e.g., Free, Paid, Freemium, Open Source)." .
+
+dtool:ProjectType a owl:Class ;
+  rdfs:label "Project Type" ;
+  rdfs:comment "Type of project behind the resource (e.g., Official, Community, Personal)." .
+
+# Categories as a SKOS concept scheme
+dtool:CategoryScheme a skos:ConceptScheme ;
+  skos:prefLabel "DevToolkit Categories" .
+
+# Category is a SKOS Concept; we still declare a class alias for clarity
+dtool:Category a owl:Class ;
+  rdfs:subClassOf skos:Concept ;
+  rdfs:label "Category" ;
+  rdfs:comment "A topical category for a Resource." .
+
+################################################################################
+# Properties (datatype + object properties)
+################################################################################
+# Datatype properties on Resource
+dtool:title a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:string ;
+  rdfs:label "title" .
+
+dtool:description a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:string ;
+  rdfs:label "description" .
+
+dtool:author a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:string ;
+  rdfs:label "author" .
+
+dtool:websiteUrl a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:anyURI ;
+  rdfs:label "website URL" .
+
+dtool:logoUrl a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:anyURI ;
+  rdfs:label "logo URL" .
+
+dtool:rating a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:integer ;
+  rdfs:label "rating" ;
+  rdfs:comment "Allowed range 0..5 (enforced at application or SHACL level)." .
+
+dtool:createdAt a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:dateTime ;
+  rdfs:label "created at" .
+
+dtool:updatedAt a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:dateTime ;
+  rdfs:label "updated at" .
+
+dtool:isMobileFriendly a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:boolean ;
+  rdfs:label "is mobile friendly" .
+
+dtool:isFeatured a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:boolean ;
+  rdfs:label "is featured" .
+
+dtool:hasTag a owl:DatatypeProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range xsd:string ;
+  rdfs:label "has tag" ;
+  rdfs:comment "Simple string tags (alternatively, model tags as SKOS concepts if you need hierarchy)." .
+
+# Object properties on Resource
+dtool:hasCategory a owl:ObjectProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range dtool:Category ;
+  rdfs:label "has category" .
+
+dtool:hasPricingModel a owl:ObjectProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range dtool:PricingModel ;
+  rdfs:label "has pricing model" .
+
+dtool:hasProjectType a owl:ObjectProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range dtool:ProjectType ;
+  rdfs:label "has project type" .
+
+dtool:hasComment a owl:ObjectProperty ;
+  rdfs:domain dtool:Resource ;
+  rdfs:range dtool:Comment ;
+  rdfs:label "has comment" .
+
+# Datatype properties on Comment
+dtool:commentUser a owl:DatatypeProperty ;
+  rdfs:domain dtool:Comment ;
+  rdfs:range xsd:string ;
+  rdfs:label "comment user" .
+
+dtool:commentText a owl:DatatypeProperty ;
+  rdfs:domain dtool:Comment ;
+  rdfs:range xsd:string ;
+  rdfs:label "comment text" .
+
+dtool:commentDate a owl:DatatypeProperty ;
+  rdfs:domain dtool:Comment ;
+  rdfs:range xsd:dateTime ;
+  rdfs:label "comment date" .
+
+################################################################################
+# Enum individuals (instances of the controlled vocab classes)
+################################################################################
+# PricingModel
+dtool:Free        a dtool:PricingModel ; rdfs:label "Free" .
+dtool:Paid        a dtool:PricingModel ; rdfs:label "Paid" .
+dtool:Freemium    a dtool:PricingModel ; rdfs:label "Freemium" .
+dtool:OpenSource  a dtool:PricingModel ; rdfs:label "Open Source" .
+
+# ProjectType
+dtool:Official   a dtool:ProjectType ; rdfs:label "Official" .
+dtool:Community  a dtool:ProjectType ; rdfs:label "Community" .
+dtool:Personal   a dtool:ProjectType ; rdfs:label "Personal" .
+
+################################################################################
+# Category individuals (SKOS concepts in the Category scheme)
+################################################################################
+
+# Helper macro-ish comment: add any categories you need here.
+dtool:Design            a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Design" .
+dtool:UIUX              a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "UI/UX" .
+dtool:Frontend          a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Frontend" .
+dtool:Backend           a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Backend" .
+dtool:Fullstack         a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Fullstack" .
+dtool:DevOps            a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "DevOps" .
+dtool:APIs              a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "APIs" .
+dtool:JavaScript        a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "JavaScript" .
+dtool:TypeScript        a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "TypeScript" .
+dtool:CSS               a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "CSS" .
+dtool:HTML              a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "HTML" .
+dtool:Frameworks       a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Frameworks" .
+dtool:VersionControl    a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Version Control" .
+dtool:Productivity      a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Productivity" .
+dtool:Testing           a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Testing" .
+dtool:Security          a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Security" .
+dtool:Accessibility     a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Accessibility" .
+dtool:AIML              a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "AI/ML" .
+dtool:Development       a dtool:Category ; skos:inScheme dtool:CategoryScheme ; skos:prefLabel "Development" .
+
